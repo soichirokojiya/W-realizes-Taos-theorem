@@ -1,0 +1,24 @@
+{
+  "title": "W realizes Tao's Theorem 1: An explicit finite unit-distance graph without bichromatic origin in 4-colorings",
+  "description": "A fully written, SAT-verified finite realization of Tao's theorem that the origin of a unit-distance graph cannot be 4-bichromatic. de Grey's 301-vertex, 1230-edge graph W is shown to realize Tao's theorem; DIMACS CNF and CaDiCaL-generated DRAT proof are provided, verified by drat-trim. Also includes core extraction, structural analysis of V -> W, and 5-coloring non-bichromaticity results on W and W+H.",
+  "creators": [
+    {
+      "name": "Kojiya, Soichiro",
+      "affiliation": ""
+    }
+  ],
+  "keywords": [
+    "Hadwiger-Nelson problem",
+    "chromatic number of the plane",
+    "unit-distance graph",
+    "SAT",
+    "DRAT proof",
+    "de Grey graph",
+    "Tao's theorem",
+    "bichromaticity"
+  ],
+  "license": "cc-by-4.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "access_right": "open"
+}
