@@ -4,6 +4,8 @@
 
 Soichiro Kojiya, April 2026.
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19658902.svg)](https://doi.org/10.5281/zenodo.19658902)
+
 ## Abstract
 
 The Hadwiger–Nelson problem asks for the chromatic number $\chi(\mathbb{R}^2)$ of the unit-distance graph of the Euclidean plane. Tao and Polymath16 contributors proved that no 4-coloring of $\mathbb{R}^2$ can contain a bichromatic vertex, thereby establishing the measurable chromatic number $\chi_m(\mathbb{R}^2) \ge 5$. Their proof uses an abstract unit-distance graph argument anchored on the half-angle identity $\eta := \exp(i \arccos(5/6)/2)$. While candidate finite witnesses (e.g., Tao's $M_1$ on roughly 278 vertices) have been discussed informally on Polymath16, no such graph has been fully written out with a third-party-verifiable unsatisfiability proof in the published literature.
@@ -23,4 +25,8 @@ All numerical claims are reproduced by a single master script `paper_verify.py` 
 
 ## Citation
 
-If you cite this work, please use the DOI provided by the Zenodo release archive linked from this repository.
+```
+Kojiya, Soichiro. (2026). W realizes Tao's Theorem 1: An explicit finite
+unit-distance graph without bichromatic origin in 4-colorings (v1.0.0).
+Zenodo. https://doi.org/10.5281/zenodo.19658902
+```
